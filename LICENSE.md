@@ -1,6 +1,7 @@
 MIT License
 
-Copyright (c) 2019 ericsson-mts
+Copyright (c) 2019 Ericsson  
+Copyright (c) 2022-2026 Andrea Mennillo
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
