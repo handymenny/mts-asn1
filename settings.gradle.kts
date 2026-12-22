@@ -3,9 +3,9 @@ rootProject.name = "uecapabilityparser-asn1"
 include(
     "antlr",
     "core",
-    "kotlinx-json",
+    "json",
     "xml",
-    "kotlin-per",
+    "per",
     "converter",
 )
 

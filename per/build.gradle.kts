@@ -3,7 +3,7 @@ plugins { alias(libs.plugins.kotlin.jvm) }
 dependencies {
     api(project(":core"))
 
-    testImplementation(project(":kotlinx-json"))
+    testImplementation(project(":json"))
     testImplementation(project(":xml"))
     testImplementation(libs.commons.io)
     testImplementation(libs.jackson.databind)

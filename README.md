@@ -16,9 +16,9 @@ modules that it needs, plus an XML format used by the tests.
 |---|---|
 | `antlr` | ASN.1 grammar, lexer and parser |
 | `core` | Translators and registries shared by the other modules |
-| `kotlin-per` | PER encoding and decoding |
-| `converter` | Conversion of text logs (Wireshark, NSG, QCAT, ...) |
-| `kotlinx-json` | JSON format |
+| `per` | PER encoding and decoding, written in Kotlin (requires `kotlin-stdlib`) |
+| `converter` | Conversion of text logs (Wireshark, NSG, QCAT, ...), written in Kotlin (requires `kotlin-stdlib`) |
+| `json` | JSON format, based on `kotlinx-serialization-json` (requires `kotlin-stdlib`) |
 | `xml` | XML format |
 
 ## Installation
@@ -28,7 +28,7 @@ Java 17 or newer is required. Artifacts are available on [JitPack](https://jitpa
 ```kotlin
 repositories { maven("https://jitpack.io") }
 
-dependencies { implementation("com.github.handymenny.uecapabilityparser-asn1:kotlin-per:<commit>") }
+dependencies { implementation("com.github.handymenny.uecapabilityparser-asn1:per:<commit>") }
 ```
 
 To build and test the project locally, run `./gradlew build`.

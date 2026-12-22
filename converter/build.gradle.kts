@@ -4,7 +4,7 @@ dependencies {
     api(project(":core"))
     implementation(libs.commons.text)
 
-    testImplementation(project(":kotlinx-json"))
+    testImplementation(project(":json"))
     testImplementation(project(":xml"))
     testImplementation(libs.jackson.databind)
     testImplementation(libs.json.unit)
