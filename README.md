@@ -32,12 +32,3 @@ dependencies { implementation("com.github.handymenny.uecapabilityparser-asn1:kot
 ```
 
 To build and test the project locally, run `./gradlew build`.
-
-## Usage
-
-See [here](https://github.com/ericsson-mts/mts-asn1/wiki/User-guide)
-
-## DISCLAIMER
-
-While we do our best to support protocols described in ASN.1 and (U)PER encoding, we cannot guarantee that our project 
-is error free. uecapabilityparser-asn1 evolve depending of the needs, please consider to [report](https://github.com/ericsson-mts/mts-asn1/wiki/Report) or contributing if you want a new feature or revise an existing one.
