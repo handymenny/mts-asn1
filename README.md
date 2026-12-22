@@ -1,6 +1,6 @@
 # **uecapabilityparser-asn1**
 [![tests](https://github.com/handymenny/uecapabilityparser-asn1/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/handymenny/uecapabilityparser-asn1/actions/workflows/test.yaml)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/handymenny/uecapabilityparser-asn1/blob/main/LICENSE.txt)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/handymenny/uecapabilityparser-asn1/blob/main/LICENSE.md)
 
 ## Description
 
