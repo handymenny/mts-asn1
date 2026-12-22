@@ -98,7 +98,7 @@ class Nsg4LTERRCTests : AbstractTests() {
     fun testUEEutraCapabilityBandCombination1024qam() {
         test(
             "UE-EUTRA-Capability",
-            "/data/nsg4/UeEutraCapabilityBandCombination1024qam.txt",
+            "/data/NSG4/UeEutraCapabilityBandCombination1024qam.txt",
             "/data/oracle/UeEutraCapabilityBandCombination1024qam.json",
             "/data/oracle/UeEutraCapabilityBandCombination1024qam.xml"
         )
@@ -109,7 +109,7 @@ class Nsg4LTERRCTests : AbstractTests() {
     fun testUEEutraCapabilityBandCombinationReduced1024qam() {
         test(
             "UE-EUTRA-Capability",
-            "/data/nsg4/UeEutraCapabilityBandCombinationReduced1024qam.txt",
+            "/data/NSG4/UeEutraCapabilityBandCombinationReduced1024qam.txt",
             "/data/oracle/UeEutraCapabilityBandCombinationReduced1024qam.json",
             "/data/oracle/UeEutraCapabilityBandCombinationReduced1024qam.xml"
         )
