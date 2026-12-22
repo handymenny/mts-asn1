@@ -1,7 +1,7 @@
 plugins { alias(libs.plugins.kotlin.jvm) apply false }
 
 // JitPack passes its own group and version
-val publishGroup = providers.gradleProperty("group").getOrElse("io.github.ericsson-mts")
+val publishGroup = providers.gradleProperty("group").getOrElse("com.github.handymenny.uecapabilityparser-asn1")
 val publishVersion = providers.gradleProperty("version").getOrElse("main-SNAPSHOT")
 
 subprojects {

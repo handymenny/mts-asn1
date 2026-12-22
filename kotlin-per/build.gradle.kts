@@ -1,11 +1,11 @@
 plugins { alias(libs.plugins.kotlin.jvm) }
 
 dependencies {
-    api(project(":mts-asn1-core"))
-    implementation(libs.commons.text)
+    api(project(":core"))
 
-    testImplementation(project(":mts-asn1-kotlinx-json"))
-    testImplementation(project(":mts-asn1-xml"))
+    testImplementation(project(":kotlinx-json"))
+    testImplementation(project(":xml"))
+    testImplementation(libs.commons.io)
     testImplementation(libs.jackson.databind)
     testImplementation(libs.json.unit)
     testImplementation(libs.junit.jupiter)

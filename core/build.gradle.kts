@@ -1,5 +1,5 @@
 dependencies {
-    api(project(":mts-asn1-antlr"))
+    api(project(":antlr"))
     api(libs.javatuples)
     api(libs.slf4j.api)
 }

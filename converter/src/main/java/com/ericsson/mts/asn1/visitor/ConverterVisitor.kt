@@ -15,7 +15,7 @@ import com.ericsson.mts.asn1.ASN1ParserBaseVisitor
 import com.ericsson.mts.asn1.registry.ConverterRegistry
 
 /**
- * Visitor down-sized for mts-asn1-converter, it visits only types and stores them in [ConverterRegistry]
+ * Visitor down-sized for the converter module, it visits only types and stores them in [ConverterRegistry]
  */
 class ConverterVisitor(private var converterRegistry: ConverterRegistry) : ASN1ParserBaseVisitor<Any?>() {
     override fun visitAssignment(ctx: AssignmentContext): Any? {
