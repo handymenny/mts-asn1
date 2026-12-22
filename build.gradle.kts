@@ -22,7 +22,11 @@ subprojects {
 
     tasks.withType<JavaCompile>().configureEach { options.encoding = "UTF-8" }
 
-    tasks.withType<Test>().configureEach { useJUnitPlatform() }
+    tasks.withType<Test>().configureEach {
+        useJUnitPlatform()
+        // Trace logs make test reports grow to hundreds of MB
+        systemProperty("org.slf4j.simpleLogger.defaultLogLevel", "info")
+    }
 
     extensions.configure<PublishingExtension> {
         publications { create<MavenPublication>("maven") { from(components["java"]) } }
