@@ -1,6 +1,6 @@
 # **mts-asn1**
-[![tests](https://github.com/handymenny/mts-asn1/actions/workflows/test.yaml/badge.svg?branch=master)](https://github.com/handymenny/mts-asn1/actions/workflows/test.yaml)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/handymenny/mts-asn1/blob/master/LICENSE.txt)
+[![tests](https://github.com/handymenny/mts-asn1/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/handymenny/mts-asn1/actions/workflows/test.yaml)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/handymenny/mts-asn1/blob/main/LICENSE.txt)
 
 ## Description
 

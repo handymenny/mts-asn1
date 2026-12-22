@@ -2,7 +2,7 @@ name: dependency-submission
 on:
   push:
     branches:
-      - master
+      - main
 jobs:
   dependencies:
     name: Dependencies
