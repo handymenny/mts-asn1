@@ -1,7 +1,4 @@
-plugins {
-    alias(libs.plugins.kotlin.jvm) apply false
-    alias(libs.plugins.kotlin.serialization) apply false
-}
+plugins { alias(libs.plugins.kotlin.jvm) apply false }
 
 // JitPack passes its own group and version
 val publishGroup = providers.gradleProperty("group").getOrElse("io.github.ericsson-mts")

@@ -4,7 +4,6 @@ dependencies {
     api(project(":mts-asn1-core"))
     implementation(libs.commons.text)
 
-    testImplementation(kotlin("test"))
     testImplementation(project(":mts-asn1-kotlinx-json"))
     testImplementation(project(":mts-asn1-xml"))
     testImplementation(libs.jackson.databind)

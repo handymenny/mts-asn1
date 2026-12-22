@@ -1,6 +1,5 @@
 [versions]
 antlr4 = "4.13.2"
-commons-codec = "1.23.0"
 commons-io = "2.22.0"
 commons-text = "1.15.0"
 jackson = "2.23.1"
@@ -15,7 +14,6 @@ xmlunit = "1.6"
 [libraries]
 antlr4 = { module = "org.antlr:antlr4", version.ref = "antlr4" }
 antlr4-runtime = { module = "org.antlr:antlr4-runtime", version.ref = "antlr4" }
-commons-codec = { module = "commons-codec:commons-codec", version.ref = "commons-codec" }
 commons-io = { module = "commons-io:commons-io", version.ref = "commons-io" }
 commons-text = { module = "org.apache.commons:commons-text", version.ref = "commons-text" }
 jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
@@ -30,4 +28,3 @@ xmlunit = { module = "xmlunit:xmlunit", version.ref = "xmlunit" }
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
-kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
