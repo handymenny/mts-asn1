@@ -59,11 +59,7 @@ class PERCharacterStringTranslatorKT(private val perTranscoder: PERTranscoderKT)
         } else {
             // 30.5.7
             if (aubUnset) {
-                perTranscoder.encodeSemiConstrainedWholeNumber(
-                    s,
-                    alb.toBigInteger(),
-                    len.toBigInteger()
-                )
+                perTranscoder.encodeUnconstrainedLengthDeterminant(s, value.length)
             } else {
                 perTranscoder.encodeConstrainedInteger(
                     s,
@@ -122,7 +118,7 @@ class PERCharacterStringTranslatorKT(private val perTranscoder: PERTranscoderKT)
         } else {
             // 30.5.7
             length = if (aubUnset) {
-                perTranscoder.decodeSemiConstrainedWholeNumber(alb.toBigInteger(), s).intValueExact()
+                perTranscoder.decodeUnconstrainedLengthDeterminant(s)
             } else {
                 perTranscoder.decodeConstrainedInteger(alb.toBigInteger(), aub.toBigInteger(), s).intValueExact()
             }

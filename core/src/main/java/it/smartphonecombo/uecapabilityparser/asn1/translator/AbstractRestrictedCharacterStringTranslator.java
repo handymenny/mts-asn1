@@ -24,13 +24,16 @@ public abstract class AbstractRestrictedCharacterStringTranslator extends Abstra
 
     public AbstractRestrictedCharacterStringTranslator init(MainRegistry mainRegistry, ASN1Parser.CharacterStringTypeContext characterStringTypeContext, List<ASN1Parser.ConstraintContext> constraintContexts) {
         this.mainRegistry = mainRegistry;
-        if (characterStringTypeContext.restrictedCharacterStringType() != null && characterStringTypeContext.restrictedCharacterStringType().PRINTABLE_STRING() != null) {
+        if (characterStringTypeContext.restrictedCharacterStringType() != null) {
             constraints = new Constraints(mainRegistry);
-            constraints.addConstraint(constraintContexts.get(0));
-            if (!constraints.hasSizeConstraint()) {
-                throw new NotHandledCaseException();
+            if (!constraintContexts.isEmpty()) {
+                constraints.addConstraint(constraintContexts.get(0));
+                if (!constraints.hasSizeConstraint()) {
+                    throw new NotHandledCaseException();
+                }
             }
             isknownMultiplierCharacterStringType = true;
+            // VisibleString is encoded with the same number of bits per character
             knownMultiplierCharacterString = KnownMultiplierCharacterString.PrintableString;
         } else {
             throw new NotHandledCaseException();
