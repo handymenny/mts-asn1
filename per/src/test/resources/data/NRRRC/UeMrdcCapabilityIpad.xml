@@ -4015,8 +4015,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4052,8 +4051,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4084,8 +4082,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4116,8 +4113,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4153,8 +4149,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4190,8 +4185,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4227,8 +4221,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4264,8 +4257,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4301,8 +4293,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4338,8 +4329,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4375,8 +4365,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4412,8 +4401,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4444,8 +4432,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4481,8 +4468,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4513,8 +4499,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4545,8 +4530,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4577,8 +4561,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4614,8 +4597,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4646,8 +4628,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4678,8 +4659,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4710,8 +4690,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4742,8 +4721,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4774,8 +4752,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4806,8 +4783,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4843,8 +4819,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4875,8 +4850,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4907,8 +4881,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4939,8 +4912,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4971,8 +4943,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -4998,8 +4969,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5025,8 +4995,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5062,8 +5031,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5099,8 +5067,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5131,8 +5098,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5168,8 +5134,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5205,8 +5170,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5237,8 +5201,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5274,8 +5237,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5311,8 +5273,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5343,8 +5304,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5380,8 +5340,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5417,8 +5376,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5454,8 +5412,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5491,8 +5448,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5528,8 +5484,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5565,8 +5520,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5602,8 +5556,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5639,8 +5592,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5671,8 +5623,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5708,8 +5659,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5740,8 +5690,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5772,8 +5721,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5804,8 +5752,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5836,8 +5783,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5873,8 +5819,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5905,8 +5850,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5937,8 +5881,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -5969,8 +5912,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6001,8 +5943,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6033,8 +5974,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6070,8 +6010,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6107,8 +6046,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6144,8 +6082,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6181,8 +6118,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6218,8 +6154,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6255,8 +6190,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6292,8 +6226,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6329,8 +6262,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6361,8 +6293,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6393,8 +6324,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6430,8 +6360,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6462,8 +6391,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6494,8 +6422,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6526,8 +6453,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6558,8 +6484,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6595,8 +6520,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6627,8 +6551,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6654,8 +6577,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6686,8 +6608,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6723,8 +6644,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6755,8 +6675,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6787,8 +6706,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6824,8 +6742,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6851,8 +6768,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6883,8 +6799,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6915,8 +6830,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6947,8 +6861,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -6979,8 +6892,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7011,8 +6923,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7038,8 +6949,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7065,8 +6975,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7092,8 +7001,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7124,8 +7032,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7156,8 +7063,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7188,8 +7094,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7220,8 +7125,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -7252,8 +7156,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>8</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>8</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>

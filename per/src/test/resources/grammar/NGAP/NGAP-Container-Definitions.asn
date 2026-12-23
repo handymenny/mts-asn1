@@ -1,4 +1,5 @@
--- ASN1START
+-- 3GPP TS 38.413 V19.3.0 (2026-06)
+-- 9.4.8	Container Definitions
 -- **************************************************************
 --
 -- Container definitions
@@ -197,4 +198,3 @@ PrivateIE-Field {NGAP-PRIVATE-IES : IEsSetParam} ::= SEQUENCE {
 }
 
 END
--- ASN1STOP

@@ -92,7 +92,7 @@
         "bandNR": 1,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -185,7 +185,7 @@
         "bandNR": 3,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -278,7 +278,7 @@
         "bandNR": 5,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -361,7 +361,7 @@
         "bandNR": 7,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -454,7 +454,7 @@
         "bandNR": 8,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -542,7 +542,7 @@
         "bandNR": 20,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -625,7 +625,7 @@
         "bandNR": 28,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -708,7 +708,7 @@
         "bandNR": 38,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -791,7 +791,7 @@
         "bandNR": 40,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -885,7 +885,7 @@
         "modifiedMPR-Behaviour": "11100000",
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -978,7 +978,7 @@
         "bandNR": 66,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -1072,7 +1072,7 @@
         "modifiedMPR-Behaviour": "10000000",
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -1165,7 +1165,7 @@
         "bandNR": 77,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",
@@ -1258,7 +1258,7 @@
         "bandNR": 78,
         "mimo-ParametersPerBand": {
           "tci-StatePDSCH": {
-            "maxNumberConfiguredTCIstatesPerCC": "n128",
+            "maxNumberConfiguredTCI-StatesPerCC": "n128",
             "maxNumberActiveTCI-PerBWP": "n4"
           },
           "pusch-TransCoherence": "nonCoherent",

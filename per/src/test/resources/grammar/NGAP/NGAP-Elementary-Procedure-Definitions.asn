@@ -1,4 +1,5 @@
--- ASN1START
+-- 3GPP TS 38.413 V19.3.0 (2026-06)
+-- 9.4.3	Elementary Procedure Definitions
 -- **************************************************************
 --
 -- Elementary Procedure definitions
@@ -28,12 +29,32 @@ FROM NGAP-CommonDataTypes
 	AMFConfigurationUpdate,
 	AMFConfigurationUpdateAcknowledge,
 	AMFConfigurationUpdateFailure,
+	AMFCPRelocationIndication,
 	AMFStatusIndication,
+	BroadcastSessionModificationFailure,
+	BroadcastSessionModificationRequest,
+	BroadcastSessionModificationResponse,
+	BroadcastSessionReleaseRequest,
+	BroadcastSessionReleaseRequired,
+	BroadcastSessionReleaseResponse,
+	BroadcastSessionSetupFailure,
+	BroadcastSessionSetupRequest,
+	BroadcastSessionSetupResponse,
+	BroadcastSessionTransportFailure,
+	BroadcastSessionTransportRequest,
+	BroadcastSessionTransportResponse,
 	CellTrafficTrace,
+	ConnectionEstablishmentIndication,
 	DeactivateTrace,
+	DistributionReleaseRequest,
+	DistributionReleaseResponse,
+	DistributionSetupFailure,
+	DistributionSetupRequest,
+	DistributionSetupResponse,
 	DownlinkNASTransport,
 	DownlinkNonUEAssociatedNRPPaTransport,
 	DownlinkRANConfigurationTransfer,
+	DownlinkRANEarlyStatusTransfer,
 	DownlinkRANStatusTransfer,
 	DownlinkUEAssociatedNRPPaTransport,
 	ErrorIndication,
@@ -46,6 +67,7 @@ FROM NGAP-CommonDataTypes
 	HandoverRequest,
 	HandoverRequestAcknowledge,
 	HandoverRequired,
+	HandoverSuccess,
 	InitialContextSetupFailure,
 	InitialContextSetupRequest,
 	InitialContextSetupResponse,
@@ -53,9 +75,24 @@ FROM NGAP-CommonDataTypes
 	LocationReport,
 	LocationReportingControl,
 	LocationReportingFailureIndication,
+	MTCommunicationHandlingRequest,
+	MTCommunicationHandlingResponse,
+	MTCommunicationHandlingFailure,
+	MulticastSessionActivationFailure,
+	MulticastSessionActivationRequest,
+	MulticastSessionActivationResponse,
+	MulticastSessionDeactivationRequest,
+	MulticastSessionDeactivationResponse,
+	MulticastSessionUpdateFailure,
+	MulticastSessionUpdateRequest,
+	MulticastSessionUpdateResponse,
+	MulticastGroupPaging,
 	NASNonDeliveryIndication,
 	NGReset,
 	NGResetAcknowledge,
+	NGRemovalFailure,
+	NGRemovalRequest,
+	NGRemovalResponse,
 	NGSetupFailure,
 	NGSetupRequest,
 	NGSetupResponse,
@@ -82,9 +119,16 @@ FROM NGAP-CommonDataTypes
 	RANConfigurationUpdate,
 	RANConfigurationUpdateAcknowledge,
 	RANConfigurationUpdateFailure,
+	RANCPRelocationIndication,
+	RANPagingRequest,
 	RerouteNASRequest,
+	RetrieveUEInformation,
 	RRCInactiveTransitionReport,
 	SecondaryRATDataUsageReport,
+	TimingSynchronisationStatusRequest,
+	TimingSynchronisationStatusResponse,
+	TimingSynchronisationStatusFailure,
+	TimingSynchronisationStatusReport,
 	TraceFailureIndication,
 	TraceStart,
 	UEContextModificationFailure,
@@ -93,40 +137,82 @@ FROM NGAP-CommonDataTypes
 	UEContextReleaseCommand,
 	UEContextReleaseComplete,
 	UEContextReleaseRequest,
+	UEContextResumeRequest,
+	UEContextResumeResponse,
+	UEContextResumeFailure,
+	UEContextSuspendRequest,
+	UEContextSuspendResponse,
+	UEContextSuspendFailure,
+	UEInformationTransfer,
 	UERadioCapabilityCheckRequest,
 	UERadioCapabilityCheckResponse,
+	UERadioCapabilityIDMappingRequest,
+	UERadioCapabilityIDMappingResponse,
 	UERadioCapabilityInfoIndication,
 	UETNLABindingReleaseRequest,
 	UplinkNASTransport,
 	UplinkNonUEAssociatedNRPPaTransport,
 	UplinkRANConfigurationTransfer,
+	UplinkRANEarlyStatusTransfer,
 	UplinkRANStatusTransfer,
 	UplinkUEAssociatedNRPPaTransport,
 	WriteReplaceWarningRequest,
-	WriteReplaceWarningResponse
+	WriteReplaceWarningResponse,
+	UplinkRIMInformationTransfer,
+	DownlinkRIMInformationTransfer,
+	InventoryRequest,
+	InventoryResponse,
+	InventoryFailure,
+	InventoryReport,
+	CommandRequest,
+	CommandResponse,
+	CommandFailure,
+	AIOTSessionReleaseCommand,
+	AIOTSessionReleaseComplete,
+	AIOTSessionReleaseRequest
+
+
 FROM NGAP-PDU-Contents
 
 	id-AMFConfigurationUpdate,
+	id-AMFCPRelocationIndication,
 	id-AMFStatusIndication,
+	id-BroadcastSessionModification,
+	id-BroadcastSessionRelease,
+	id-BroadcastSessionReleaseRequired,
+	id-BroadcastSessionSetup,
+	id-BroadcastSessionTransport,
 	id-CellTrafficTrace,
+	id-ConnectionEstablishmentIndication,
 	id-DeactivateTrace,
+	id-DistributionRelease,
+	id-DistributionSetup,
 	id-DownlinkNASTransport,
 	id-DownlinkNonUEAssociatedNRPPaTransport,
 	id-DownlinkRANConfigurationTransfer,
+	id-DownlinkRANEarlyStatusTransfer,
 	id-DownlinkRANStatusTransfer,
+	id-DownlinkRIMInformationTransfer,
 	id-DownlinkUEAssociatedNRPPaTransport,
 	id-ErrorIndication,
 	id-HandoverCancel,
 	id-HandoverNotification,
 	id-HandoverPreparation,
 	id-HandoverResourceAllocation,
+	id-HandoverSuccess,
 	id-InitialContextSetup,
 	id-InitialUEMessage,
 	id-LocationReport,
 	id-LocationReportingControl,
 	id-LocationReportingFailureIndication,
+	id-MTCommunicationHandling,
+	id-MulticastGroupPaging,
+	id-MulticastSessionActivation,
+	id-MulticastSessionDeactivation,
+	id-MulticastSessionUpdate,
 	id-NASNonDeliveryIndication,
 	id-NGReset,
+	id-NGRemoval,
 	id-NGSetup,
 	id-OverloadStart,
 	id-OverloadStop,
@@ -142,23 +228,41 @@ FROM NGAP-PDU-Contents
 	id-PWSFailureIndication,
 	id-PWSRestartIndication,
 	id-RANConfigurationUpdate,
+	id-RANCPRelocationIndication,
+	id-RANPagingRequest,
 	id-RerouteNASRequest,
+	id-RetrieveUEInformation,
 	id-RRCInactiveTransitionReport,
 	id-SecondaryRATDataUsageReport,
+	id-TimingSynchronisationStatus,
+	id-TimingSynchronisationStatusReport,
 	id-TraceFailureIndication,
 	id-TraceStart,
 	id-UEContextModification,
 	id-UEContextRelease,
 	id-UEContextReleaseRequest,
+	id-UEContextResume,
+	id-UEContextSuspend,
+	id-UEInformationTransfer,
 	id-UERadioCapabilityCheck,
+	id-UERadioCapabilityIDMapping,
 	id-UERadioCapabilityInfoIndication,
 	id-UETNLABindingRelease,
 	id-UplinkNASTransport,
 	id-UplinkNonUEAssociatedNRPPaTransport,
 	id-UplinkRANConfigurationTransfer,
+	id-UplinkRANEarlyStatusTransfer,
 	id-UplinkRANStatusTransfer,
+	id-UplinkRIMInformationTransfer,
 	id-UplinkUEAssociatedNRPPaTransport,
-	id-WriteReplaceWarning
+	id-WriteReplaceWarning,
+	id-InventoryRequest,
+	id-InventoryReport,
+	id-CommandRequest,
+	id-AIOTSessionRelease,
+	id-AIOTSessionReleaseRequest
+
+
 FROM NGAP-Constants;
 
 -- **************************************************************
@@ -228,10 +332,20 @@ NGAP-ELEMENTARY-PROCEDURES NGAP-ELEMENTARY-PROCEDURE ::= {
 
 NGAP-ELEMENTARY-PROCEDURES-CLASS-1 NGAP-ELEMENTARY-PROCEDURE ::= {
 	aMFConfigurationUpdate			|
+	broadcastSessionModification	|
+	broadcastSessionRelease			|
+	broadcastSessionSetup			|
+	broadcastSessionTransport					|
+	distributionSetup				|
+	distributionRelease				|
 	handoverCancel					|
 	handoverPreparation				|
 	handoverResourceAllocation		|
 	initialContextSetup				|
+	mTCommunicationHandling			|
+	multicastSessionActivation					|
+	multicastSessionDeactivation				|
+	multicastSessionUpdate			|
 	nGReset							|
 	nGSetup							|
 	pathSwitchRequest				|
@@ -241,48 +355,75 @@ NGAP-ELEMENTARY-PROCEDURES-CLASS-1 NGAP-ELEMENTARY-PROCEDURE ::= {
 	pDUSessionResourceSetup			|
 	pWSCancel						|
 	rANConfigurationUpdate			|
+	timingSynchronisationStatus		|
 	uEContextModification			|
 	uEContextRelease				|
+	uEContextResume								|
+	uEContextSuspend							|
 	uERadioCapabilityCheck			|
-	writeReplaceWarning
+	uERadioCapabilityIDMapping		|
+	writeReplaceWarning							|
+	nGRemoval									|
+	inventoryRequest							|
+	commandRequest								|
+	aIOTSessionRelease							,
+	...
 }
 
 NGAP-ELEMENTARY-PROCEDURES-CLASS-2 NGAP-ELEMENTARY-PROCEDURE ::= {
+	aMFCPRelocationIndication		|
 	aMFStatusIndication				|
+	broadcastSessionReleaseRequired	|
 	cellTrafficTrace				|
+	connectionEstablishmentIndication	|
 	deactivateTrace					|
-	downlinkNASTransport			|
-	downlinkNonUEAssociatedNRPPaTransport	|
+	downlinkNASTransport						|
+	downlinkNonUEAssociatedNRPPaTransport		|
 	downlinkRANConfigurationTransfer	|
+	downlinkRANEarlyStatusTransfer	|
 	downlinkRANStatusTransfer		|
-	downlinkUEAssociatedNRPPaTransport	|
+	downlinkRIMInformationTransfer				|
+	downlinkUEAssociatedNRPPaTransport			|
 	errorIndication					|
 	handoverNotification			|
-	initialUEMessage				|
+	handoverSuccess								|
+	initialUEMessage							|
 	locationReport					|
 	locationReportingControl		|
 	locationReportingFailureIndication	|
+	multicastGroupPaging			|
 	nASNonDeliveryIndication		|
 	overloadStart					|
 	overloadStop					|
-	paging							|
+	paging										|
 	pDUSessionResourceNotify		|
 	privateMessage					|
 	pWSFailureIndication						|
 	pWSRestartIndication			|
+	rANCPRelocationIndication		|
+	rANPagingRequest				|
 	rerouteNASRequest				|
+	retrieveUEInformation						|
 	rRCInactiveTransitionReport					|
 	secondaryRATDataUsageReport		|
+	timingSynchronisationStatusReport	|
 	traceFailureIndication			|
 	traceStart						|
 	uEContextReleaseRequest			|
+	uEInformationTransfer						|
 	uERadioCapabilityInfoIndication	|
 	uETNLABindingRelease			|
 	uplinkNASTransport				|
 	uplinkNonUEAssociatedNRPPaTransport	|
 	uplinkRANConfigurationTransfer	|
+	uplinkRANEarlyStatusTransfer				|
 	uplinkRANStatusTransfer			|
-	uplinkUEAssociatedNRPPaTransport
+	uplinkRIMInformationTransfer				|
+	uplinkUEAssociatedNRPPaTransport			|
+	inventoryReport								|
+	aIOTSessionReleaseRequest					,
+	...
+
 }
 
 -- **************************************************************
@@ -299,10 +440,53 @@ aMFConfigurationUpdate NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				reject
 }
 
+aMFCPRelocationIndication NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		AMFCPRelocationIndication
+	PROCEDURE CODE			id-AMFCPRelocationIndication
+	CRITICALITY				reject
+}
+
 aMFStatusIndication NGAP-ELEMENTARY-PROCEDURE ::={
 	INITIATING MESSAGE		AMFStatusIndication
 	PROCEDURE CODE			id-AMFStatusIndication
 	CRITICALITY				ignore
+}
+
+broadcastSessionModification NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		BroadcastSessionModificationRequest
+	SUCCESSFUL OUTCOME		BroadcastSessionModificationResponse
+	UNSUCCESSFUL OUTCOME	BroadcastSessionModificationFailure
+	PROCEDURE CODE			id-BroadcastSessionModification
+	CRITICALITY				reject
+}
+
+broadcastSessionRelease NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		BroadcastSessionReleaseRequest
+	SUCCESSFUL OUTCOME		BroadcastSessionReleaseResponse
+	PROCEDURE CODE			id-BroadcastSessionRelease
+	CRITICALITY				reject
+}
+
+broadcastSessionReleaseRequired NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		BroadcastSessionReleaseRequired
+	PROCEDURE CODE			id-BroadcastSessionReleaseRequired
+	CRITICALITY				reject
+}
+
+broadcastSessionSetup NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		BroadcastSessionSetupRequest
+	SUCCESSFUL OUTCOME		BroadcastSessionSetupResponse
+	UNSUCCESSFUL OUTCOME	BroadcastSessionSetupFailure
+	PROCEDURE CODE			id-BroadcastSessionSetup
+	CRITICALITY				reject
+}
+
+broadcastSessionTransport NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		BroadcastSessionTransportRequest
+	SUCCESSFUL OUTCOME		BroadcastSessionTransportResponse
+	UNSUCCESSFUL OUTCOME	BroadcastSessionTransportFailure
+	PROCEDURE CODE			id-BroadcastSessionTransport
+	CRITICALITY				reject
 }
 
 cellTrafficTrace NGAP-ELEMENTARY-PROCEDURE ::={
@@ -311,10 +495,31 @@ cellTrafficTrace NGAP-ELEMENTARY-PROCEDURE ::={
 	CRITICALITY				ignore
 }
 
+connectionEstablishmentIndication NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		ConnectionEstablishmentIndication
+	PROCEDURE CODE			id-ConnectionEstablishmentIndication
+	CRITICALITY				reject
+}
+
 deactivateTrace NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		DeactivateTrace
 	PROCEDURE CODE			id-DeactivateTrace
 	CRITICALITY				ignore
+}
+
+distributionSetup NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		DistributionSetupRequest
+	SUCCESSFUL OUTCOME		DistributionSetupResponse
+	UNSUCCESSFUL OUTCOME	DistributionSetupFailure
+	PROCEDURE CODE			id-DistributionSetup
+	CRITICALITY				reject
+}
+
+distributionRelease NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		DistributionReleaseRequest
+	SUCCESSFUL OUTCOME		DistributionReleaseResponse
+	PROCEDURE CODE			id-DistributionRelease
+	CRITICALITY				reject
 }
 
 downlinkNASTransport NGAP-ELEMENTARY-PROCEDURE ::= {
@@ -332,6 +537,12 @@ downlinkNonUEAssociatedNRPPaTransport NGAP-ELEMENTARY-PROCEDURE ::= {
 downlinkRANConfigurationTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		DownlinkRANConfigurationTransfer
 	PROCEDURE CODE			id-DownlinkRANConfigurationTransfer
+	CRITICALITY				ignore
+}
+
+downlinkRANEarlyStatusTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		DownlinkRANEarlyStatusTransfer
+	PROCEDURE CODE			id-DownlinkRANEarlyStatusTransfer
 	CRITICALITY				ignore
 }
 
@@ -382,6 +593,12 @@ handoverResourceAllocation NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				reject
 }
 
+handoverSuccess NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		HandoverSuccess
+	PROCEDURE CODE			id-HandoverSuccess
+	CRITICALITY				ignore
+}
+
 initialContextSetup NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		InitialContextSetupRequest
 	SUCCESSFUL OUTCOME		InitialContextSetupResponse
@@ -414,6 +631,43 @@ locationReportingFailureIndication NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				ignore
 }
 
+mTCommunicationHandling NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		MTCommunicationHandlingRequest
+	SUCCESSFUL OUTCOME		MTCommunicationHandlingResponse
+	UNSUCCESSFUL OUTCOME	MTCommunicationHandlingFailure
+	PROCEDURE CODE			id-MTCommunicationHandling
+	CRITICALITY				reject
+}
+
+multicastSessionActivation NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		MulticastSessionActivationRequest
+	SUCCESSFUL OUTCOME		MulticastSessionActivationResponse
+	UNSUCCESSFUL OUTCOME	MulticastSessionActivationFailure
+	PROCEDURE CODE			id-MulticastSessionActivation
+	CRITICALITY				reject
+}
+
+multicastSessionDeactivation NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		MulticastSessionDeactivationRequest
+	SUCCESSFUL OUTCOME		MulticastSessionDeactivationResponse
+	PROCEDURE CODE			id-MulticastSessionDeactivation
+	CRITICALITY				reject
+}
+
+multicastSessionUpdate NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		MulticastSessionUpdateRequest
+	SUCCESSFUL OUTCOME		MulticastSessionUpdateResponse
+	UNSUCCESSFUL OUTCOME	MulticastSessionUpdateFailure
+	PROCEDURE CODE			id-MulticastSessionUpdate
+	CRITICALITY				reject
+}
+
+multicastGroupPaging 		NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		MulticastGroupPaging
+	PROCEDURE CODE			id-MulticastGroupPaging
+	CRITICALITY				ignore
+}
+
 nASNonDeliveryIndication NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		NASNonDeliveryIndication
 	PROCEDURE CODE			id-NASNonDeliveryIndication
@@ -432,6 +686,14 @@ nGSetup NGAP-ELEMENTARY-PROCEDURE ::= {
 	SUCCESSFUL OUTCOME		NGSetupResponse
 	UNSUCCESSFUL OUTCOME	NGSetupFailure
 	PROCEDURE CODE			id-NGSetup
+	CRITICALITY				reject
+}
+
+nGRemoval NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		NGRemovalRequest
+	SUCCESSFUL OUTCOME		NGRemovalResponse
+	UNSUCCESSFUL OUTCOME	NGRemovalFailure
+	PROCEDURE CODE			id-NGRemoval
 	CRITICALITY				reject
 }
 
@@ -528,9 +790,27 @@ rANConfigurationUpdate NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				reject
 }
 
+rANCPRelocationIndication NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		RANCPRelocationIndication
+	PROCEDURE CODE			id-RANCPRelocationIndication
+	CRITICALITY				reject
+}
+
+rANPagingRequest NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		RANPagingRequest
+	PROCEDURE CODE			id-RANPagingRequest
+	CRITICALITY				ignore
+}
+
 rerouteNASRequest NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		RerouteNASRequest
 	PROCEDURE CODE			id-RerouteNASRequest
+	CRITICALITY				reject
+}
+
+retrieveUEInformation NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		RetrieveUEInformation
+	PROCEDURE CODE			id-RetrieveUEInformation
 	CRITICALITY				reject
 }
 
@@ -543,6 +823,20 @@ rRCInactiveTransitionReport NGAP-ELEMENTARY-PROCEDURE ::= {
 secondaryRATDataUsageReport NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		SecondaryRATDataUsageReport
 	PROCEDURE CODE			id-SecondaryRATDataUsageReport
+	CRITICALITY				ignore
+}
+
+timingSynchronisationStatus NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		TimingSynchronisationStatusRequest
+	SUCCESSFUL OUTCOME		TimingSynchronisationStatusResponse
+	UNSUCCESSFUL OUTCOME	TimingSynchronisationStatusFailure
+	PROCEDURE CODE			id-TimingSynchronisationStatus
+	CRITICALITY				reject
+}
+
+timingSynchronisationStatusReport NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		TimingSynchronisationStatusReport
+	PROCEDURE CODE			id-TimingSynchronisationStatusReport
 	CRITICALITY				ignore
 }
 
@@ -579,10 +873,39 @@ uEContextReleaseRequest NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				ignore
 }
 
+uEContextResume NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UEContextResumeRequest
+	SUCCESSFUL OUTCOME		UEContextResumeResponse
+	UNSUCCESSFUL OUTCOME	UEContextResumeFailure
+	PROCEDURE CODE			id-UEContextResume
+	CRITICALITY				reject
+}
+
+uEContextSuspend NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UEContextSuspendRequest
+	SUCCESSFUL OUTCOME		UEContextSuspendResponse
+	UNSUCCESSFUL OUTCOME	UEContextSuspendFailure
+	PROCEDURE CODE			id-UEContextSuspend
+	CRITICALITY				reject
+}
+
+uEInformationTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UEInformationTransfer
+	PROCEDURE CODE			id-UEInformationTransfer
+	CRITICALITY				reject
+}
+
 uERadioCapabilityCheck NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		UERadioCapabilityCheckRequest
 	SUCCESSFUL OUTCOME		UERadioCapabilityCheckResponse
 	PROCEDURE CODE			id-UERadioCapabilityCheck
+	CRITICALITY				reject
+}
+
+uERadioCapabilityIDMapping NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UERadioCapabilityIDMappingRequest
+	SUCCESSFUL OUTCOME		UERadioCapabilityIDMappingResponse
+	PROCEDURE CODE			id-UERadioCapabilityIDMapping
 	CRITICALITY				reject
 }
 
@@ -616,6 +939,12 @@ uplinkRANConfigurationTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				ignore
 }
 
+uplinkRANEarlyStatusTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UplinkRANEarlyStatusTransfer
+	PROCEDURE CODE			id-UplinkRANEarlyStatusTransfer
+	CRITICALITY				reject
+}
+
 uplinkRANStatusTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
 	INITIATING MESSAGE		UplinkRANStatusTransfer
 	PROCEDURE CODE			id-UplinkRANStatusTransfer
@@ -635,7 +964,51 @@ writeReplaceWarning NGAP-ELEMENTARY-PROCEDURE ::= {
 	CRITICALITY				reject
 }
 
+uplinkRIMInformationTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		UplinkRIMInformationTransfer
+	PROCEDURE CODE			id-UplinkRIMInformationTransfer
+	CRITICALITY				ignore
+}
+
+downlinkRIMInformationTransfer NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		DownlinkRIMInformationTransfer
+	PROCEDURE CODE			id-DownlinkRIMInformationTransfer
+	CRITICALITY				ignore
+}
+
+inventoryRequest NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		InventoryRequest
+	SUCCESSFUL OUTCOME		InventoryResponse
+	UNSUCCESSFUL OUTCOME	InventoryFailure
+	PROCEDURE CODE			id-InventoryRequest
+	CRITICALITY				reject
+}
+
+inventoryReport NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		InventoryReport
+	PROCEDURE CODE			id-InventoryReport
+	CRITICALITY				reject
+}
+
+commandRequest NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		CommandRequest
+	SUCCESSFUL OUTCOME		CommandResponse
+	UNSUCCESSFUL OUTCOME	CommandFailure
+	PROCEDURE CODE			id-CommandRequest
+	CRITICALITY				reject
+}
+
+aIOTSessionRelease NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		AIOTSessionReleaseCommand
+	SUCCESSFUL OUTCOME		AIOTSessionReleaseComplete
+	PROCEDURE CODE			id-AIOTSessionRelease
+	CRITICALITY				reject
+}
+
+aIOTSessionReleaseRequest NGAP-ELEMENTARY-PROCEDURE ::= {
+	INITIATING MESSAGE		AIOTSessionReleaseRequest
+	PROCEDURE CODE			id-AIOTSessionReleaseRequest
+	CRITICALITY				reject
+}
+
 END
--- ASN1STOP
-
-

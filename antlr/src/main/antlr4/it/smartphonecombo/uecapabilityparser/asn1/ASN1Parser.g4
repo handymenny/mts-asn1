@@ -566,4 +566,4 @@ booleanValue:  TRUE_LITERAL | FALSE_LITERAL | TRUE_SMALL_LITERAL | FALSE_SMALL_L
 characterStringType: restrictedCharacterStringType
 ;
 
-restrictedCharacterStringType: PRINTABLE_STRING;
+restrictedCharacterStringType: PRINTABLE_STRING | VISIBLE_STRING;

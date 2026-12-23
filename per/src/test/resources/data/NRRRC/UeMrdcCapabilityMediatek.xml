@@ -876,8 +876,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -903,40 +902,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
-                </ca-ParametersNR-v1540>
-            </supportedBandCombinationList-v1540>
-            <supportedBandCombinationList-v1540>
-                <bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                </bandList-v1540>
-                <ca-ParametersNR-v1540>
-                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -967,8 +933,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -999,8 +964,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1031,8 +995,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1063,19 +1026,13 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
             </supportedBandCombinationList-v1540>
             <supportedBandCombinationList-v1540>
                 <bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
                     <bandList-v1540>
                         <srs-TxSwitch>
                             <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
@@ -1100,8 +1057,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1137,8 +1093,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1174,8 +1129,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1211,8 +1165,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1224,50 +1177,6 @@
                             <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
                         </srs-TxSwitch>
                     </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                </bandList-v1540>
-                <ca-ParametersNR-v1540>
-                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
-                </ca-ParametersNR-v1540>
-            </supportedBandCombinationList-v1540>
-            <supportedBandCombinationList-v1540>
-                <bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                    <bandList-v1540>
-                        <srs-TxSwitch>
-                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
-                        </srs-TxSwitch>
-                    </bandList-v1540>
-                </bandList-v1540>
-                <ca-ParametersNR-v1540>
-                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
-                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
-                </ca-ParametersNR-v1540>
-            </supportedBandCombinationList-v1540>
-            <supportedBandCombinationList-v1540>
-                <bandList-v1540>
                     <bandList-v1540>
                         <srs-TxSwitch>
                             <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
@@ -1292,8 +1201,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1305,6 +1213,22 @@
                             <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
                         </srs-TxSwitch>
                     </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                </bandList-v1540>
+                <ca-ParametersNR-v1540>
+                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
+                </ca-ParametersNR-v1540>
+            </supportedBandCombinationList-v1540>
+            <supportedBandCombinationList-v1540>
+                <bandList-v1540>
                     <bandList-v1540>
                         <srs-TxSwitch>
                             <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
@@ -1324,8 +1248,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1356,8 +1279,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1388,8 +1310,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1420,8 +1341,69 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
+                </ca-ParametersNR-v1540>
+            </supportedBandCombinationList-v1540>
+            <supportedBandCombinationList-v1540>
+                <bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                </bandList-v1540>
+                <ca-ParametersNR-v1540>
+                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                    </csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                    <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
+                </ca-ParametersNR-v1540>
+            </supportedBandCombinationList-v1540>
+            <supportedBandCombinationList-v1540>
+                <bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>notSupported</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                    <bandList-v1540>
+                        <srs-TxSwitch>
+                            <supportedSRS-TxPortSwitch>t1r2</supportedSRS-TxPortSwitch>
+                        </srs-TxSwitch>
+                    </bandList-v1540>
+                </bandList-v1540>
+                <ca-ParametersNR-v1540>
+                    <csi-RS-IM-ReceptionForFeedbackPerBandComb>
+                        <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1442,8 +1424,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
@@ -1469,8 +1450,7 @@
                 <ca-ParametersNR-v1540>
                     <csi-RS-IM-ReceptionForFeedbackPerBandComb>
                         <maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>10</maxNumberSimultaneousNZP-CSI-RS-ActBWP-AllCC>
-                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64
-                        </totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
+                        <totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>64</totalNumberPortsSimultaneousNZP-CSI-RS-ActBWP-AllCC>
                     </csi-RS-IM-ReceptionForFeedbackPerBandComb>
                     <simultaneousCSI-ReportsAllCC>5</simultaneousCSI-ReportsAllCC>
                 </ca-ParametersNR-v1540>
