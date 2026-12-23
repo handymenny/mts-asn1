@@ -17,7 +17,7 @@ modules that it needs, plus an XML format used by the tests.
 | `antlr` | ASN.1 grammar, lexer and parser |
 | `core` | Translators and registries shared by the other modules |
 | `per` | PER encoding and decoding, written in Kotlin (requires `kotlin-stdlib`) |
-| `converter` | Conversion of text logs (Wireshark, NSG, QCAT, ...), written in Kotlin (requires `kotlin-stdlib`) |
+| `converter` | Conversion of text logs (Wireshark, NSG, Efira, QCAT, ...), written in Kotlin (requires `kotlin-stdlib`) |
 | `json` | JSON format, based on `kotlinx-serialization-json` (requires `kotlin-stdlib`) |
 | `xml` | XML format |
 
