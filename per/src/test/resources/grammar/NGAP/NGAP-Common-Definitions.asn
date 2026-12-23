@@ -1,4 +1,5 @@
--- ASN1START
+-- 3GPP TS 38.413 V19.3.0 (2026-06)
+-- 9.4.6	Common Definitions
 -- **************************************************************
 --
 -- Common definitions
@@ -28,7 +29,6 @@ ProtocolExtensionID	::= INTEGER (0..65535)
 
 ProtocolIE-ID		::= INTEGER (0..65535)
 
-TriggeringMessage	::= ENUMERATED { initiating-message, successful-outcome, unsuccessfull-outcome }
+TriggeringMessage	::= ENUMERATED { initiating-message, successful-outcome, unsuccessful-outcome }
 
 END
--- ASN1STOP
