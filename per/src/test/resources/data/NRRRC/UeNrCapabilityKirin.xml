@@ -73,7 +73,7 @@
                 <bandNR>1</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -120,13 +120,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -157,7 +155,7 @@
                 <bandNR>3</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -204,13 +202,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -241,7 +237,7 @@
                 <bandNR>28</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -288,13 +284,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -323,7 +317,7 @@
                 <bandNR>38</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -370,13 +364,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -406,7 +398,7 @@
                 <bandNR>41</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -453,13 +445,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -492,7 +482,7 @@
                 <bandNR>77</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -539,13 +529,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -577,7 +565,7 @@
                 <bandNR>78</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -624,13 +612,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
@@ -663,7 +649,7 @@
                 <bandNR>79</bandNR>
                 <mimo-ParametersPerBand>
                     <tci-StatePDSCH>
-                        <maxNumberConfiguredTCIstatesPerCC>n16</maxNumberConfiguredTCIstatesPerCC>
+                        <maxNumberConfiguredTCI-StatesPerCC>n16</maxNumberConfiguredTCI-StatesPerCC>
                         <maxNumberActiveTCI-PerBWP>n1</maxNumberActiveTCI-PerBWP>
                     </tci-StatePDSCH>
                     <pusch-TransCoherence>nonCoherent</pusch-TransCoherence>
@@ -710,13 +696,11 @@
                     <csi-ReportFramework>
                         <maxNumberPeriodicCSI-PerBWP-ForCSI-Report>1</maxNumberPeriodicCSI-PerBWP-ForCSI-Report>
                         <maxNumberAperiodicCSI-PerBWP-ForCSI-Report>1</maxNumberAperiodicCSI-PerBWP-ForCSI-Report>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>0</maxNumberSemiPersistentCSI-PerBWP-ForCSI-Report>
                         <maxNumberPeriodicCSI-PerBWP-ForBeamReport>1</maxNumberPeriodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-PerBWP-ForBeamReport>1</maxNumberAperiodicCSI-PerBWP-ForBeamReport>
                         <maxNumberAperiodicCSI-triggeringStatePerCC>n15</maxNumberAperiodicCSI-triggeringStatePerCC>
-                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0
-                        </maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
+                        <maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>0</maxNumberSemiPersistentCSI-PerBWP-ForBeamReport>
                         <simultaneousCSI-ReportsPerCC>2</simultaneousCSI-ReportsPerCC>
                     </csi-ReportFramework>
                     <csi-RS-ForTracking>
