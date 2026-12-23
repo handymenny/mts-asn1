@@ -105,4 +105,9 @@ public class LTERRCUeCapabilityTests extends AbstractTests {
   void testUeEutraCapabilityOmitEnDc() throws Exception {
     test("UE-EUTRA-Capability", "/data/LTERRC/UL_DCCH/UeEutraCapabilityOmitEnDc.bin", "/data/LTERRC/UL_DCCH/UeEutraCapabilityOmitEnDc.json", "/data/LTERRC/UL_DCCH/UeEutraCapabilityOmitEnDc.xml");
   }
+
+  @Test
+  void testUeEutraCapabilityQualcommEfira() throws Exception {
+    test("UE-EUTRA-Capability", "/data/LTERRC/UL_DCCH/UeEutraCapabilityQualcommEfira.bin", "/data/LTERRC/UL_DCCH/UeEutraCapabilityQualcommEfira.json", "/data/LTERRC/UL_DCCH/UeEutraCapabilityQualcommEfira.xml");
+  }
 }

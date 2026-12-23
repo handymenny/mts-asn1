@@ -97,4 +97,11 @@ public class NRRRCUeCapabilityTests extends AbstractTests {
     /* This message contains extensions, the encoding test may fail if a specification other than "3GPP TS 38.331 V17.2.0" is used */
     test("UE-NR-Capability", "/data/NRRRC/UeNrCapabilityOmitEnDc.bin", "/data/NRRRC/UeNrCapabilityOmitEnDc.json", "/data/NRRRC/UeNrCapabilityOmitEnDc.xml");
   }
+
+  @Test
+  void testUeNrCapabilityMediatekEfira() throws Exception {
+    /* The binary is the capture re-encoded from its decoded content: the encoder doesn't rebuild the
+     * original bytes */
+    test("UE-NR-Capability", "/data/NRRRC/UeNrCapabilityMediatekEfira.bin", "/data/NRRRC/UeNrCapabilityMediatekEfira.json", "/data/NRRRC/UeNrCapabilityMediatekEfira.xml");
+  }
 }

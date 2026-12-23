@@ -4,7 +4,7 @@ import it.smartphonecombo.uecapabilityparser.asn1.ASN1Parser.*
 import java.math.BigInteger
 
 /**
- * Implementation of [AbstractConverter] for NSG 4.x and AirScreen 2.x
+ * Implementation of [AbstractConverter] for NSG 4.x, AirScreen 2.x and Efira
  */
 class ConverterNSG : AbstractConverter() {
     private var nsgVersion36 = false
